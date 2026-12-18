@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Introduction ♡</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fce4ec, #eee5ff);
+    color: #554451;
+}
+
+.card {
+    max-width: 450px;
+    width: 100%;
+    padding: 35px 25px;
+    background: white;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px #00000015;
+}
+
+.heart {
+    font-size: 40px;
+    color: #e58ba9;
+}
+
+h1 {
+    color: #a65f7c;
+    font-size: 28px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #766875;
+}
+
+.message {
+    background: #fff3f7;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 25px 0;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+button {
+    border: none;
+    padding: 13px 22px;
+    border-radius: 25px;
+    background: #d78da9;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #bd7290;
+}
+
+#reply {
+    margin-top: 20px;
+    color: #a65f7c;
+    font-size: 14px;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #b9a5b1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="heart">♡</div>
+
+    <h1>Hi, Nice to Meet You!</h1>
+
+    <p>
+        Hai, kamu! 
+        Sepertinya lucu juga ya, kita bisa kenal dari Leo.
+        Padahal baru sehari, tapi sudah sempat ngobrol
+        bahkan telepon juga.
+    </p>
+
+    <div class="message">
+        Aku tahu kita masih benar-benar orang asing
+        yang sedang mencoba saling mengenal.
+
+        Aku juga paham kalau mungkin kamu punya alasan
+        untuk berhati-hati dan nggak mudah percaya sama cowok.
+
+        Aku nggak akan meminta kamu untuk langsung percaya.
+        Menurutku, trust itu dibangun, bukan diminta.
+
+        Kita nggak perlu buru-buru.
+        Nggak perlu punya ekspektasi terlalu tinggi juga.
+
+        Just enjoy the conversation,
+        saling mengenal, dan lihat ke depannya bagaimana.
+    </div>
+
+    <p>
+        Anyway, senang bisa kenal kamu.
+        Semoga obrolan kita ke depannya tetap menyenangkan. :)
+    </p>
+
+    <button onclick="document.getElementById('reply').innerHTML='Glad to know you! ♡'">
+        Click Me ♡
+    </button>
+
+    <div id="reply"></div>
+
+    <footer>
+        Just two strangers getting to know each other.
+    </footer>
+
+</div>
+
+</body>
+</html>
